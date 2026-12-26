@@ -6,18 +6,13 @@
 ///   --dart-define=GEMINI_API_KEY=your_gemini_key \
 ///   --dart-define=GROQ_API_KEY=your_groq_key
 /// ```
+/// Never add a `defaultValue` with a real key: this repository is public.
 class AppConfig {
   /// Google Gemini API Key for multimodal hand & face analysis and dream interpretation.
-  static const String geminiApiKey = String.fromEnvironment(
-    'GEMINI_API_KEY',
-    defaultValue: 'AIzaSyDbnTcHFYi-eexcars1zCguBtyrWxkGyAk',
-  );
+  static const String geminiApiKey = String.fromEnvironment('GEMINI_API_KEY');
 
   /// Groq API Key (Llama 3.3) for fast semantic synthesis commentary.
-  static const String groqApiKey = String.fromEnvironment(
-    'GROQ_API_KEY',
-    defaultValue: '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',
-  );
+  static const String groqApiKey = String.fromEnvironment('GROQ_API_KEY');
 
   /// Gemini API Base URL
   static const String geminiBaseUrl =
